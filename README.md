@@ -46,9 +46,9 @@ Le détail, avec les recommandations chiffrées et les limites, est dans le [rap
 
 Trois pages : vue d'ensemble, rentabilité et remises, retours et clients.
 
-![Vue d'ensemble](dashboard/page1_vue_ensemble.png)
-![Rentabilité et remises](dashboard/page2_rentabilite_remises.png)
-![Retours et clients](dashboard/page3_retours_clients.png)
+![Vue_ensemble](dashboard/page1_vue_ensemble.png)
+![Rentabilite_remises](dashboard/page2_rentabilite_remises.png)
+![Retours_clients](dashboard/page3_retours_clients.png)
 
 ## Contenu du dépôt
 
