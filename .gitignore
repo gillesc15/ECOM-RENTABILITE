@@ -1,0 +1,19 @@
+# Données brutes : non versionnées (téléchargées par scripts/01_telecharger.py)
+data/*.csv
+!data/.gitkeep
+
+# Fichiers lourds ou contenant les données
+*.pbix
+*.xlsx
+!excel/analyse_ecommerce_synthese.xlsx
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets
+kaggle.json
+.env
