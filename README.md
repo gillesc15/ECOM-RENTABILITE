@@ -48,7 +48,7 @@ Trois pages : vue d'ensemble, rentabilité et remises, retours et clients.
 
 ![Vue_ensemble](dashboard/page1_vue_ensemble.png)
 ![Rentabilite_remises](dashboard/page2_rentabilite_remises.png)
-![Retours__clients](dashboard/page3_retours_clients.png)
+![Retours_clients](dashboard/page3_retours_clients.png)
 
 ## Contenu du dépôt
 
