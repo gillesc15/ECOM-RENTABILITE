@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Analyse de la rentabilité d'une boutique en ligne
 
 Projet de portfolio data analyst, réalisé avec Python, Power BI et Excel.
@@ -102,7 +101,4 @@ Le classeur `excel/analyse_ecommerce_synthese.xlsx` contient une feuille de synt
 - Données probablement simulées.
 - Gains estimés à ventes constantes : ce sont des ordres de grandeur, pas des prévisions.
 - Les liens observés sont des associations, pas des causes.
-- Le profit du fichier est calculé sur le montant final, taxe et livraison comprises.
-=======
-# ECOM-RENTABILITE
->>>>>>> 4dba64fba20511a7caee6455d65c7833275f2017
+- Le profit du fichier est calculé sur le montant final,taxe et livraison comprises.
